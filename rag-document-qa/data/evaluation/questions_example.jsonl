@@ -1,0 +1,1 @@
+{"question": "What is the purpose of retrieval-augmented generation?", "ground_truth": "RAG combines information retrieval with language generation by grounding responses in retrieved external context."}
